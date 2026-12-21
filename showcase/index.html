@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salephone market showcase</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237dce6a'/><text x='16' y='22' text-anchor='middle' font-size='16' fill='%2310200f'>S</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="banner" id="disclaimer"></div>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="mark">S</div>
+          <div>
+            <h1>Salephone</h1>
+            <p>Smartphone market listings, comparisons, and trends</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#market">Market</a>
+          <a href="#pipeline">Pipeline</a>
+          <a href="https://github.com/Ywacch/smartphone_datagrabber">Data collection</a>
+          <a href="https://github.com/Ywacch/SalephoneAPI">API repo</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div>
+          <div class="kicker">Portfolio showcase</div>
+          <h2>See the used-phone market as a comparable catalog.</h2>
+          <p>
+            Salephone collects marketplace listings, maps them onto specific phones, and serves price history through an API.
+            This page is a self-contained product demo built from realistic synthetic fixtures, because the original local dataset is not available here.
+          </p>
+        </div>
+        <aside class="hero-card">
+          <div class="kicker">How to read this demo</div>
+          <h3>Listings in, comparable prices out</h3>
+          <p class="meta">
+            Each card is a phone plus storage size. The detail pane compares fixture asks across sources, plots a 12-week synthetic trend, and suggests a list price from the median delivered cost.
+          </p>
+        </aside>
+      </section>
+
+      <section class="stats" id="stats"></section>
+
+      <section id="market">
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="Search iPhone, Pixel, Galaxy…" />
+          <select id="brand" aria-label="Filter by brand"></select>
+        </div>
+        <div class="layout">
+          <div class="phone-grid" id="phone-grid"></div>
+          <aside class="panel" id="detail"></aside>
+        </div>
+      </section>
+
+      <section id="pipeline">
+        <div class="kicker" style="margin-top: 32px;">Ingestion and API context</div>
+        <h2 style="margin: 8px 0 0;">From marketplace scrape to a price a seller can use</h2>
+        <div class="pipeline" id="pipeline-grid"></div>
+      </section>
+
+      <footer class="footer">
+        <div>Showcase data is synthetic. Live collection lives in <a href="https://github.com/Ywacch/smartphone_datagrabber">smartphone_datagrabber</a>.</div>
+        <div>API: <a href="https://github.com/Ywacch/SalephoneAPI">Ywacch/SalephoneAPI</a></div>
+      </footer>
+    </div>
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
